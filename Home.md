@@ -14,5 +14,6 @@ These pages describe each rule in [humanmade/phpstan-rules](https://github.com/h
 
 ## Using the rules
 
+- [Adding the rules to a project](Adding-the-rules-to-a-project): run only these rules, without a PHPStan level, and add them to CI.
 - [Configuration](Configuration): add your own check helpers, opt in to more hooks, and turn rules off.
 - [When rules stay silent](When-rules-stay-silent): what the rules can't prove, and so don't report.

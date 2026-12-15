@@ -7,5 +7,6 @@
 
 **Using the rules**
 
+- [Adding to a project](Adding-the-rules-to-a-project)
 - [Configuration](Configuration)
 - [When rules stay silent](When-rules-stay-silent)
